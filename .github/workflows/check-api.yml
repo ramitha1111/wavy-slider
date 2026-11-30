@@ -1,6 +1,7 @@
 name: Check library API binary compatibility
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
